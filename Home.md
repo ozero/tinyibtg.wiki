@@ -8,7 +8,7 @@
   - （OKならそのまま掲示板スクリプトの本体処理へ）
 
 - 未認可の人は `/login_tg.php` に飛ばされます。
-  - ここ、Apache&mod_rewriteで `.htaccess` でクッキーみてログイン状態を判定＆飛ばす、の方が汎用性あっていいかもしんない。
+  - ここ、Apache&mod_rewriteで `.htaccess` でクッキーみてログイン状態を判定＆飛ばす、の方が汎用性あっていいかもしんない。正当性チェックはできないけど。
 https://tenman.info/labo/snip/archives/1535
 
 - `/login_tg.php` では、TG公式のTGログイン用JSウィジェットが動作します。
