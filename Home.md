@@ -18,7 +18,7 @@ https://tenman.info/labo/snip/archives/1535
 - `/check_authorization.php` では、POSTされた内容のhashを比較し、内容の正当性を調べます。
   - 正当性がOKならば、bot向けTG HTTP APIの `getChatMember` にて問合せします。
   - 問合せにより、認証されたユーザが所定のグループ(chat_id)に所属してるいるかを確認します。
-    - chat_idの調べかた：["Telegram event handler | InfluxData Documentation"](https://docs.influxdata.com/kapacitor/v1.5/event_handlers/telegram/#get-your-telegram-chat-id)
+    - chat_idの調べかた：https://stackoverflow.com/questions/32423837/telegram-bot-how-to-get-a-group-chat-id
 
   - OKならば、アクセスを認可し、その旨をユーザ情報とともにcookieに保存します。
 
